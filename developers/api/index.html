@@ -492,6 +492,8 @@
       
         
       
+        
+      
     
     
     
@@ -2808,6 +2810,8 @@
       
         
       
+        
+      
     
     
     
@@ -2903,6 +2907,33 @@
     
   
   Allow and Deny Lists
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../adv-topics/appauth/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  App Authentication Changes
 
     
   </span>
@@ -5275,6 +5306,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#appauth" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        AppAuth
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#webtransceiver" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -6177,12 +6219,42 @@ their links:</p>
 <p>These return JSON that is self-describing.</p>
 <h2 id="authentication-apis">Authentication APIs</h2>
 <p>There are node registration APIs available for applications.</p>
+<h3 id="appauth">AppAuth</h3>
+<p>AllStarLink AppAuth is the supported, modern way to connect a node-less application to a AllStarLinkNode. The system, including all implementation details, is documented at <a href="https://github.com/AllStarLink/Standards/blob/main/ASL002-App_Authentication.md">ASL002 - App Authentication</a>.</p>
 <h3 id="webtransceiver">WebTransceiver</h3>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>This system is deprecated and scheduled for removal on 2027-12-07</p>
+</div>
 <p>The original Web Transceiver (WT) was a browser-based Java applet that one could use from the AllStarLink website to call nodes directly. That feature itself has been long gone since browsers no longer support Java Applets. However, the background technology still exists and has been leveraged for other applications.</p>
-<p>Using this method, clients are issued a token by <a href="https://www.allstarlink.org/">allstarlink.org</a> either "faking" a login on using the <code>/api/v2/auth-wt-legacy</code> API endpoint. Clients provide the ASL portal username and password and receive back a token. The client then places an unauthenticated IAX call to a node which is handled by the <code>[allstar-public]</code> context. Within that context is a mechanism for verifying that the token for the incoming CallerID (the callsign) is valid. If it is, it lets the call through and connects the application to the node. If it can’t validate, then it hangs up.</p>
-<p>If you are a node owner, and you wish to allow these applications to connect to your node via the Web Transceiver method, you need to ensure that WT is enabled in your <code>Node Settings</code> in the Web Portal. See <a href="../../basics/portal/#editing-node-parameters">Editing Node Parameters</a> for more information on how to find this setting.
-You should also confirm that you have an <code>[allstar-public]</code> context in <code>extensions.conf</code>, and that it isn't commented out (it should be there and active, unless you've previously made changes).</p>
+<p>This method is deprecated and will be removed according to the following schedule:</p>
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>What Happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>December 5, 2026</strong></td>
+<td>The one-year transition period begins.</td>
+</tr>
+<tr>
+<td><strong>June 3, 2027</strong></td>
+<td>Apps still using the old WebTransceiver login stop working.</td>
+</tr>
+<tr>
+<td><strong>December 6, 2027</strong></td>
+<td>Nodes that have not been updated can no longer accept connections from apps.</td>
+</tr>
+</tbody>
+</table>
 <h3 id="simple-node-auth">Simple Node Auth</h3>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>This system is deprecated and scheduled for removal on 2027-12-07</p>
+</div>
 <p>This API is for authenticating infrastructure clients such as node audio
 test sites using the Node number and node password. This API is not "open"
 in that arrangement to use them must be made with the AllStarLink
@@ -6190,26 +6262,22 @@ Infrastructure Administrators. Contact N8EI or WA8WCO
 on <a href="https://community.allstarlink.org">The ASL Community</a>.</p>
 <p><strong>URL:</strong> https://allstarlink.org/api/simple-node.auth.php</p>
 <p><strong>HTTP Method:</strong> POST</p>
-<p><strong>Input:</strong>
+<p><strong>Input:</strong></p>
 <div class="highlight"><pre><span></span><code><span class="w">    </span><span class="p">{</span>
 <span class="w">        </span><span class="err">'api'</span><span class="p">:</span><span class="err">'API_PASSWORD</span><span class="w"> </span><span class="p">,</span><span class="w">       </span><span class="err">&lt;</span><span class="mi">---</span><span class="w"> </span><span class="err">provided</span><span class="w"> </span><span class="err">by</span><span class="w"> </span><span class="err">ASL</span><span class="w"> </span><span class="err">I</span><span class="kc">nfra</span><span class="w"> </span><span class="err">Admi</span><span class="kc">ns</span>
 <span class="w">        </span><span class="err">'</span><span class="kc">n</span><span class="err">ode'</span><span class="p">:</span><span class="err">'NODE_NUMBER'</span><span class="w"> </span><span class="p">,</span>
 <span class="w">        </span><span class="err">'passwd'</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="err">'NODE_PASSWORD'</span><span class="p">,</span>
 <span class="w">        </span><span class="err">'cookie'</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="err">'COOKIE'</span><span class="w">         </span><span class="err">&lt;</span><span class="mi">---</span><span class="w"> </span><span class="err">a</span><span class="kc">n</span><span class="err">y</span><span class="w"> </span><span class="err">s</span><span class="kc">tr</span><span class="err">i</span><span class="kc">n</span><span class="err">g</span><span class="w"> </span><span class="err">desired</span><span class="w"> </span><span class="err">by</span><span class="w"> </span><span class="kc">t</span><span class="err">he</span><span class="w"> </span><span class="err">app</span>
 <span class="w">    </span><span class="p">}</span>
-</code></pre></div></p>
-<p><strong>Output:</strong>
+</code></pre></div>
+<p><strong>Output:</strong></p>
 <div class="highlight"><pre><span></span><code><span class="w">      </span><span class="p">{</span>
 <span class="w">           </span><span class="err">'s</span><span class="kc">tatus</span><span class="err">'</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="s2">"OK"</span><span class="w"> </span><span class="err">|</span><span class="w"> </span><span class="s2">"ERR"</span>
 <span class="w">           </span><span class="err">'au</span><span class="kc">t</span><span class="err">h'</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="s2">"1"</span><span class="w"> </span><span class="err">|</span><span class="w"> </span><span class="s2">"0"</span><span class="w"> </span><span class="p">,</span><span class="w">    </span><span class="err">&lt;</span><span class="mi">----</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="err">=</span><span class="w"> </span><span class="err">Success</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="err">=</span><span class="w"> </span><span class="err">Failure</span>
 <span class="w">           </span><span class="err">'cookie'</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="err">'COOKIE'</span><span class="w">     </span><span class="err">&lt;</span><span class="mi">----</span><span class="w"> </span><span class="err">As</span><span class="w"> </span><span class="err">provided</span><span class="w"> </span><span class="err">by</span><span class="w"> </span><span class="err">i</span><span class="kc">n</span><span class="err">pu</span><span class="kc">t</span><span class="w"> </span><span class="err">or</span><span class="w"> </span><span class="err">emp</span><span class="kc">t</span><span class="err">y</span><span class="w"> </span><span class="err">s</span><span class="kc">tr</span><span class="err">i</span><span class="kc">n</span><span class="err">g</span>
 <span class="w">           </span><span class="err">'msg'</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="err">'MESSAGE'</span><span class="w">       </span><span class="err">&lt;</span><span class="mi">---</span><span class="w"> </span><span class="err">I</span><span class="kc">f</span><span class="w"> </span><span class="err">s</span><span class="kc">tatus</span><span class="w"> </span><span class="err">=</span><span class="w"> </span><span class="err">Error</span><span class="p">,</span><span class="w"> </span><span class="err">has</span><span class="w"> </span><span class="kc">t</span><span class="err">he</span><span class="w"> </span><span class="err">error</span><span class="p">,</span><span class="w"> </span><span class="err">o</span><span class="kc">t</span><span class="err">herwise</span><span class="w"> </span><span class="err">bla</span><span class="kc">n</span><span class="err">k</span>
 <span class="w">      </span><span class="p">}</span>
-</code></pre></div></p>
-<div class="admonition danger">
-<p class="admonition-title">Danger</p>
-<p>All other HTTP methods or malformed JSON will be ignored.</p>
-</div>
+</code></pre></div>
 
 
 
