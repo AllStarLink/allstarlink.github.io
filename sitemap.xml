@@ -202,12 +202,6 @@
         <loc>https://allstarlink.github.io/basics/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/basics/commands/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/basics/gettingstarted/</loc>
-      </url>
-      <url>
         <loc>https://allstarlink.github.io/basics/glossary/</loc>
       </url>
       <url>
@@ -356,9 +350,6 @@
       </url>
       <url>
         <loc>https://allstarlink.github.io/pi/cockpit-updates/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/user-guide/</loc>
       </url>
       <url>
         <loc>https://allstarlink.github.io/user-guide/asl-cmds-tools/</loc>
