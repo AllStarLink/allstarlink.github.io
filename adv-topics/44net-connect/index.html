@@ -3458,6 +3458,33 @@
 
                 
               
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../howto/wt-appauth/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Wt appauth
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
             </ul>
           </nav>
         
@@ -6874,6 +6901,11 @@
 <p><a href="https://wiki.ampr.org/wiki/Main_Page">44Net</a>, also known as AMPRNet, is a block of globally routable IPv4 addresses allocated for amateur radio use.</p>
 <p><a href="https://connect.44net.cloud/">44Net Connect</a> gives an amateur radio operator a publicly routable IPv4 address in the 44Net space. That address is delivered to the operator's system through a VPN tunnel.</p>
 <p>For AllStarLink, 44Net Connect is most useful when a node cannot receive inbound IAX2 connections because it is behind NAT, CGNAT, a restrictive router, or a network where port forwarding is not available. 44Net Connect can provide a public <code>44.x.x.x</code> address that other nodes can reach.</p>
+<div class="admonition warning advanced users only">
+<p class="admonition-title">Warning</p>
+<p>These directions are only for advanced users who have specific needs in a VPN tunnel. Regular users
+should use ASL WebUI's <a href="../../web-ui/network/#44net-connect">44Net Connect configuration tool</a>.</p>
+</div>
 <p>Most users only need 44Net Connect for inbound AllStarLink IAX2 connections. It can also make other services reachable from the Internet, such as EchoLink, VOTER/RTCM, and web services such as Allmon3. However, every exposed service adds risk. It is recommended to start with allowing just the IAX2 service and only add other services when you know you need them.</p>
 <h2 id="understanding-security-risks">1. Understanding Security Risks</h2>
 <div class="admonition danger">
