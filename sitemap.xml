@@ -4,82 +4,166 @@
         <loc>https://allstarlink.github.io/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/adv-topics/</loc>
+        <loc>https://allstarlink.github.io/basics/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/basics/portal/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/basics/standardcommands/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/basics/glossary/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/install/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/install/pi-appliance/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/install/pi-appliance/pi-detailed/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/install/debian/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/install/debian/install/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/install/debian/deb-appliance/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/install/debian/docker/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/install/debian/os-upgrades/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/allmon3/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/allmon3/install/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/allmon3/config/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/allmon3/usermgmt/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/allmon3/https/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/install/whats-new/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/basics/incompatibles/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/web-ui/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/web-ui/install/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/web-ui/first-setup/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/web-ui/overview/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/web-ui/nodes/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/web-ui/tuning/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/web-ui/asterisk/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/web-ui/allmon3/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/web-ui/hardware/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/web-ui/diagnostics/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/web-ui/backups/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/web-ui/https/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/web-ui/network/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/web-ui/config-edit/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/pi/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/pi/cockpit-get-started/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/pi/cockpit-basics/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/pi/cockpit-console/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/pi/cockpit-network/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/pi/cockpit-updates/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/pi/cockpit-services/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/pi/cockpit-firewall/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/user-guide/menu/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/user-guide/asl-cmds-tools/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/user-guide/updates/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/user-guide/support/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/user-guide/passwords/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/user-guide/troubleshooting/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/user-guide/phoneportal/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/user-guide/externalapps/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/user-guide/betatest/</loc>
       </url>
       <url>
         <loc>https://allstarlink.github.io/adv-topics/44net-connect/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/adv-topics/allowdenylists/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/appauth/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/apprpt-dialplan/</loc>
-      </url>
-      <url>
         <loc>https://allstarlink.github.io/adv-topics/aprs/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/archivedir/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/audio-level/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/audiofilters/</loc>
       </url>
       <url>
         <loc>https://allstarlink.github.io/adv-topics/autopatch/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/adv-topics/broadcastify/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/condiscpgm/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/conftmpl/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/courtesytones/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/daq/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/dns-servers/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/dtmffunctions/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/dtmftoscript/</loc>
-      </url>
-      <url>
         <loc>https://allstarlink.github.io/adv-topics/echolink/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/elkelink/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/eurorptr/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/eventmgmt/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/fallback-ap/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/gpio/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/hotspot_hd/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/httpreg/</loc>
       </url>
       <url>
         <loc>https://allstarlink.github.io/adv-topics/iax-auth/</loc>
@@ -89,18 +173,6 @@
       </url>
       <url>
         <loc>https://allstarlink.github.io/adv-topics/iaxreg/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/linkacttimer/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/litz/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/macros/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/mdc1200/</loc>
       </url>
       <url>
         <loc>https://allstarlink.github.io/adv-topics/multinodesnetwork/</loc>
@@ -115,22 +187,49 @@
         <loc>https://allstarlink.github.io/adv-topics/other-software/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/adv-topics/parrotmode/</loc>
-      </url>
-      <url>
         <loc>https://allstarlink.github.io/adv-topics/permanentnode/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/permissions/</loc>
       </url>
       <url>
         <loc>https://allstarlink.github.io/adv-topics/privatenodes/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/adv-topics/radio-connections/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/remotebase/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/adv-topics/remotebase/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/sip-phone/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/adv-topics/broadcastify/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/adv-topics/tlb/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/adv-topics/archivedir/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/adv-topics/audio-level/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/adv-topics/courtesytones/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/adv-topics/elkelink/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/adv-topics/eurorptr/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/adv-topics/gpio/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/adv-topics/hotspot_hd/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/adv-topics/mdc1200/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/adv-topics/parrotmode/</loc>
       </url>
       <url>
         <loc>https://allstarlink.github.io/adv-topics/rxtoneburst/</loc>
@@ -139,163 +238,145 @@
         <loc>https://allstarlink.github.io/adv-topics/sa818modules/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/adv-topics/scheduler/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/sleepmode/</loc>
       </url>
       <url>
         <loc>https://allstarlink.github.io/adv-topics/simplevoter/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/adv-topics/sip-phone/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/sleepmode/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/soundfiles/</loc>
-      </url>
-      <url>
         <loc>https://allstarlink.github.io/adv-topics/tailmessage/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/telemetry/</loc>
       </url>
       <url>
         <loc>https://allstarlink.github.io/adv-topics/timeofday/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/adv-topics/tlb/</loc>
-      </url>
-      <url>
         <loc>https://allstarlink.github.io/adv-topics/tonemacros/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/tonesignalling/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/totp-auth/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/tts/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/adv-topics/uefi-secureboot/</loc>
       </url>
       <url>
         <loc>https://allstarlink.github.io/adv-topics/usbinterfaces/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/allmon3/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/tts/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/allmon3/config/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/condiscpgm/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/allmon3/https/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/linkacttimer/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/allmon3/install/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/litz/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/allmon3/usermgmt/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/macros/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/basics/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/dtmftoscript/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/basics/glossary/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/scheduler/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/basics/incompatibles/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/allowdenylists/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/basics/portal/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/appauth/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/basics/standardcommands/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/fallback-ap/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/config/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/totp-auth/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/config/config-structure/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/uefi-secureboot/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/config/echolink_conf/</loc>
+        <loc>https://allstarlink.github.io/voter/voter-firmware/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/config/extensions_conf/</loc>
+        <loc>https://allstarlink.github.io/voter/voter-gps/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/config/iax_conf/</loc>
+        <loc>https://allstarlink.github.io/voter/voter-audio/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/config/rpt_auth_conf/</loc>
+        <loc>https://allstarlink.github.io/voter/voter-buffers/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/config/rpt_conf/</loc>
+        <loc>https://allstarlink.github.io/voter/voter-simulcasting/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/config/simpleusb_conf/</loc>
+        <loc>https://allstarlink.github.io/voter/voter-mixmode/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/config/tlb_conf/</loc>
+        <loc>https://allstarlink.github.io/voter/voter-proxy/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/config/voter_conf/</loc>
+        <loc>https://allstarlink.github.io/voter/voter-quantar/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/developers/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/conftmpl/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/developers/api/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/dtmffunctions/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/developers/aptly/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/permissions/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/developers/iaxtext/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/telemetry/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/developers/package-builds/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/dns-servers/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/developers/source-code/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/httpreg/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/developers/source-install/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/audiofilters/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/developers/versioning/</loc>
+        <loc>https://allstarlink.github.io/voter/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/howto/wt-appauth/</loc>
+        <loc>https://allstarlink.github.io/voter/about-voter/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/install/</loc>
+        <loc>https://allstarlink.github.io/voter/voter-audioanalysis/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/install/debian/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/apprpt-dialplan/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/install/debian/deb-appliance/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/daq/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/install/debian/docker/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/eventmgmt/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/install/debian/install/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/soundfiles/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/install/debian/os-upgrades/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/tonesignalling/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/install/pi-appliance/</loc>
+        <loc>https://allstarlink.github.io/adv-topics/radio-connections/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/install/pi-appliance/pi-detailed/</loc>
+        <loc>https://allstarlink.github.io/voter/voter-protocol/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/install/whats-new/</loc>
+        <loc>https://allstarlink.github.io/voter/voter-chan_voter/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/voter/rtcm-hardware/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/voter/voter-hardware/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/voter/voter-menus/</loc>
       </url>
       <url>
         <loc>https://allstarlink.github.io/mans/</loc>
@@ -322,153 +403,66 @@
         <loc>https://allstarlink.github.io/mans/asl-setup-dkms-mok/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/mans/sa818-menu/</loc>
+        <loc>https://allstarlink.github.io/mans/sa818/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/mans/sa818/</loc>
+        <loc>https://allstarlink.github.io/mans/sa818-menu/</loc>
       </url>
       <url>
         <loc>https://allstarlink.github.io/mans/simpleusb-tune-menu/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/pi/</loc>
+        <loc>https://allstarlink.github.io/config/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/pi/cockpit-basics/</loc>
+        <loc>https://allstarlink.github.io/config/config-structure/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/pi/cockpit-console/</loc>
+        <loc>https://allstarlink.github.io/config/echolink_conf/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/pi/cockpit-firewall/</loc>
+        <loc>https://allstarlink.github.io/config/extensions_conf/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/pi/cockpit-get-started/</loc>
+        <loc>https://allstarlink.github.io/config/iax_conf/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/pi/cockpit-network/</loc>
+        <loc>https://allstarlink.github.io/config/rpt_conf/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/pi/cockpit-services/</loc>
+        <loc>https://allstarlink.github.io/config/rpt_auth_conf/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/pi/cockpit-updates/</loc>
+        <loc>https://allstarlink.github.io/config/simpleusb_conf/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/user-guide/asl-cmds-tools/</loc>
+        <loc>https://allstarlink.github.io/config/tlb_conf/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/user-guide/betatest/</loc>
+        <loc>https://allstarlink.github.io/config/voter_conf/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/user-guide/externalapps/</loc>
+        <loc>https://allstarlink.github.io/developers/source-install/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/user-guide/menu/</loc>
+        <loc>https://allstarlink.github.io/developers/api/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/user-guide/passwords/</loc>
+        <loc>https://allstarlink.github.io/developers/iaxtext/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/user-guide/phoneportal/</loc>
+        <loc>https://allstarlink.github.io/developers/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/user-guide/support/</loc>
+        <loc>https://allstarlink.github.io/developers/package-builds/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/user-guide/troubleshooting/</loc>
+        <loc>https://allstarlink.github.io/developers/source-code/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/user-guide/updates/</loc>
+        <loc>https://allstarlink.github.io/developers/aptly/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/voter/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/voter/about-voter/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/voter/rtcm-hardware/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/voter/voter-audio/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/voter/voter-audioanalysis/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/voter/voter-buffers/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/voter/voter-chan_voter/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/voter/voter-firmware/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/voter/voter-gps/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/voter/voter-hardware/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/voter/voter-menus/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/voter/voter-mixmode/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/voter/voter-protocol/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/voter/voter-proxy/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/voter/voter-quantar/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/voter/voter-simulcasting/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/web-ui/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/web-ui/allmon3/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/web-ui/asterisk/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/web-ui/backups/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/web-ui/config-edit/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/web-ui/diagnostics/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/web-ui/first-setup/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/web-ui/hardware/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/web-ui/https/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/web-ui/install/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/web-ui/network/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/web-ui/nodes/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/web-ui/overview/</loc>
-      </url>
-      <url>
-        <loc>https://allstarlink.github.io/web-ui/tuning/</loc>
+        <loc>https://allstarlink.github.io/developers/versioning/</loc>
       </url>
 </urlset>
