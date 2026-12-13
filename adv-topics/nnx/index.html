@@ -6751,7 +6751,7 @@
 <h1 id="node-number-extensions-nnx">Node Number Extensions (NNX)</h1>
 <p>A Node Number Extension is a method to expand any issued node number to as many as ten node numbers. The reasons for this are to allow users to assign themselves sequential node numbers while preserving and expanding valuable node number space. The concept is very simple, allow users to optionally expand the length of any of their node numbers by one digit.</p>
 <h2 id="nnx-example">NNX Example</h2>
-<p>When a user with an existing node number selects to extend the number, they go to the portal and select to <strong>Extend</strong> a node, rather than <strong>Request</strong> a new node. The portal converts node xxxxx to xxxxx0 and adds node xxxx1 to the user’s node list. An additional eight NNX nodes may be added for a total of 10 sequential (xxxxx0 thru xxxxx9) node numbers. The reason xxxxx has to be changed to xxxxx0 is because AllStarLink would connect to node xxxxx when attempting to dial node xxxx1.</p>
+<p>When a user with an existing node number selects to extend the number, they go to the portal and select to <strong>Split</strong> the number <strong>into extensions</strong>, rather than <strong>Request</strong> a new node. The portal converts node xxxxx to xxxxx0 and adds node xxxx1 to the user’s node list. An additional eight NNX nodes may be added for a total of 10 sequential (xxxxx0 thru xxxxx9) node numbers. The reason xxxxx has to be changed to xxxxx0 is because AllStarLink would connect to node xxxxx when attempting to dial node xxxx1.</p>
 <p>Example:</p>
 <div class="highlight"><pre><span></span><code>Initial Node:                       63001
 NNX Conversion:                     63001 --&gt; 630010
@@ -6760,7 +6760,7 @@ NNX Node Pool:                      630010 to 630019
 <p>Once the node user has reconfigured their node computer (if previously registered as xxxxx), both node numbers register, show on the AllStar nodes list, show on stats page, appear in <a href="../../allmon3/">Allmon3</a> and of course can connect or be connected to.   </p>
 <div class="admonition note">
 <p class="admonition-title">First Time Registration</p>
-<p>New users that have not yet been issued a node number would <strong>Request</strong> their initial node number first. Then you can <strong>Extend</strong> the issued node number to allow up to ten nodes to be created. See the <a href="../../basics/">Getting Started</a> section of the manual for information on requesting your initial node number.</p>
+<p>New users that have not yet been issued a node number would <strong>Request</strong> their initial node number first. Then you can <strong>Split</strong> the issued node number into extensions to allow up to ten nodes to be created. See the <a href="../../basics/">Getting Started</a> section of the manual for information on requesting your initial node number.</p>
 </div>
 <h2 id="requirements">Requirements</h2>
 <p>Use of NNX node numbers is totally optional, but strongly recommended. The prior node request process still exists. Existing and new users may continue to request new node numbers per current policy.</p>
@@ -6777,29 +6777,28 @@ NNX Node Pool:                      630010 to 630019
 <h3 id="extend-a-node-number">Extend a Node Number</h3>
 <p>Log in to the <a href="https://www.allstarlink.org/portal">AllStarLink Portal</a> with your user credentials. From the <strong>Portal</strong> menu, choose <strong>Node Settings</strong>.</p>
 <p><a class="glightbox" data-type="image" href="../img/1_NNX_Node_Settings.png"><img alt="Step 1 Node Settings" src="../img/1_NNX_Node_Settings.png" width="400" /></a></p>
-<p>You will see your current assigned nodes. Click <strong>Continue</strong> to proceed.</p>
-<p><a class="glightbox" data-type="image" href="../img/2_NNX_Continue.png"><img alt="Step 2 Node Settings Continue" src="../img/2_NNX_Continue.png" width="400" /></a></p>
-<p>Ensure <strong>Extend</strong> is in bold (the currently selected tab), pick the node you want to extend from the drop down menu, then click <strong>Continue</strong>.</p>
+<p>You will see your current assigned nodes. Click <strong>Manage node numbers</strong> to proceed.</p>
+<p><a class="glightbox" data-type="image" href="../img/2_NNX_Continue.png"><img alt="Step 2 Manage Node Numbers" src="../img/2_NNX_Continue.png" width="400" /></a></p>
+<p>The <strong>Node Numbers</strong> page lists each of your node numbers. Find the node number you want to extend, then click <strong>Split into extensions…</strong>.</p>
 <p><a class="glightbox" data-type="image" href="../img/3_NNX_Extend_Continue.png"><img alt="Step 3 Select Node" src="../img/3_NNX_Extend_Continue.png" width="400" /></a></p>
-<p>Confirm that you indeed want to proceed with extending your node number.</p>
-<p><a class="glightbox" data-type="image" href="../img/4_NNX_Extend_Confirm.png"><img alt="Step 4 Proceed" src="../img/4_NNX_Extend_Confirm.png" width="400" /></a></p>
-<p>You should see a <strong>Success</strong> message when your node has successfully been extended. Click <strong>OK</strong> to continue.</p>
-<p><a class="glightbox" data-type="image" href="../img/5_NNX_Success.png"><img alt="Step 5 Success" src="../img/5_NNX_Success.png" width="400" /></a></p>
-<p>You will be returned to your Nodes page, showing your available node numbers. You should now see that you Initial Node Number has been extended (adding a <code>0</code> on the end), and a new node ending in <code>1</code> has also been created.</p>
+<p>The next page shows what will change. Confirm that you indeed want to proceed with extending your node number by clicking <strong>Split 63001</strong> (with your own node number).</p>
+<p><a class="glightbox" data-type="image" href="../img/4_NNX_Extend_Confirm.png"><img alt="Step 4 Confirm Split" src="../img/4_NNX_Extend_Confirm.png" width="400" /></a></p>
+<p>You should see a <strong>Split Done</strong> message when your node has successfully been extended. Click <strong>Node Settings</strong> to continue.</p>
+<p><a class="glightbox" data-type="image" href="../img/5_NNX_Success.png"><img alt="Step 5 Split Done" src="../img/5_NNX_Success.png" width="400" /></a></p>
+<p>You will be returned to your Nodes page, showing your available node numbers. You should now see that your Initial Node Number has been extended (adding a <code>0</code> on the end), and a new node ending in <code>1</code> has also been created.</p>
 <p><a class="glightbox" data-type="image" href="../img/6_NNX_New_Nodes.png"><img alt="Step 6 New NNX" src="../img/6_NNX_New_Nodes.png" width="400" /></a></p>
 <p>At this point, you can modify each node as desired. You can re-assign them to different servers, as well as modify their individual node parameters by clicking on the node number. You can now proceed with configuring your node on your actual server, using the <a href="../../user-guide/menu/">ASL3 Menu</a> to complete your <code>Node Setup</code>. </p>
 <p>If you wish to create additional nodes, see the next section.</p>
 <h3 id="add-an-additional-nnx-node">Add an Additional NNX Node</h3>
-<p>From the <strong>Node Settings</strong> page, click <strong>Continue</strong> to open the <strong>Extend/Request/Remove</strong> page.</p>
-<p><a class="glightbox" data-type="image" href="../img/6_NNX_New_Nodes.png"><img alt="Step 1 New NNX" src="../img/6_NNX_New_Nodes.png" width="400" /></a></p>
-<p>To add another NNX Node, ensure you are on the <strong>Extend</strong> tab (it will be bold), choose the node you wish to add an additional NNX to from the drop down menu, then click <strong>Continue</strong>.</p>
-<p><a class="glightbox" data-type="image" href="../img/7_NNX_Add.png"><img alt="Step 2 Add New NNX" src="../img/7_NNX_Add.png" width="400" /></a></p>
-<p>On the following screen, click <strong>Submit</strong> to add the next NNX in sequence.</p>
-<p><a class="glightbox" data-type="image" href="../img/8_NNX_Add_Confirm.png"><img alt="Step 3 Add NNX Confirmation" src="../img/8_NNX_Add_Confirm.png" width="400" /></a></p>
-<p>You should see a <strong>Success</strong> message when your additional node has been added. Click <strong>OK</strong> to continue.</p>
-<p><a class="glightbox" data-type="image" href="../img/9_NNX_Add_Success.png"><img alt="Step 4 Add NNX Success" src="../img/9_NNX_Add_Success.png" width="400" /></a></p>
-<p>You will be returned to your Nodes page, your new NNX node number will now appear in your Nodes List.</p>
-<p><a class="glightbox" data-type="image" href="../img/10_NNX_New_Nodes.png"><img alt="Step 5 New NNX Nodes List" src="../img/10_NNX_New_Nodes.png" width="400" /></a></p>
+<p>From the <strong>Node Settings</strong> page, click <strong>Manage node numbers</strong> to open the <strong>Node Numbers</strong> page.</p>
+<p>A node number that has been extended lists its extensions, with the next available one marked <strong>next</strong>. To add it, click the <strong>Add extension</strong> button, which includes the new node number (for example, <strong>Add extension 630012</strong>).</p>
+<p><a class="glightbox" data-type="image" href="../img/7_NNX_Add.png"><img alt="Step 1 Add New NNX" src="../img/7_NNX_Add.png" width="400" /></a></p>
+<p>On the following screen, check the new node number, then click <strong>Add extension</strong> again to confirm.</p>
+<p><a class="glightbox" data-type="image" href="../img/8_NNX_Add_Confirm.png"><img alt="Step 2 Add NNX Confirmation" src="../img/8_NNX_Add_Confirm.png" width="400" /></a></p>
+<p>You should see an <strong>Extension Added</strong> message when your additional node has been added.</p>
+<p><a class="glightbox" data-type="image" href="../img/9_NNX_Add_Success.png"><img alt="Step 3 Add NNX Success" src="../img/9_NNX_Add_Success.png" width="400" /></a></p>
+<p>Click <strong>Node Settings</strong> to return to your Nodes page, where your new NNX node number will now appear in your Nodes List.</p>
+<p><a class="glightbox" data-type="image" href="../img/10_NNX_New_Nodes.png"><img alt="Step 4 New NNX Nodes List" src="../img/10_NNX_New_Nodes.png" width="400" /></a></p>
 <p>At this point, you can modify each node as desired. You can re-assign them to different servers, as well as modify their individual node parameters by clicking on the node number. You can now proceed with configuring your node on your actual server, using the <a href="../../user-guide/menu/">ASL3 Menu</a> to complete your <code>Node Setup</code>.</p>
 <h3 id="revert-a-nnx-back-to-an-inn">Revert a NNX Back to an INN</h3>
 <p>Should you decide that you no longer want to use extended node numbers, you can revert back from NNX to a base node number (Initial Node Number).</p>
@@ -6807,28 +6806,27 @@ NNX Node Pool:                      630010 to 630019
 <p class="admonition-title">Deletes All NNX Nodes!!</p>
 <p>Be warned, proceeding to revert your NNX node back to a base node number <strong>will delete all NNX node numbers</strong>. </p>
 </div>
-<p>From the <strong>Node Settings</strong> page, click <strong>Continue</strong> to open the <strong>Extend/Request/Remove</strong> page.</p>
-<p><a class="glightbox" data-type="image" href="../img/6_NNX_New_Nodes.png"><img alt="Step 1 NNX Node List" src="../img/6_NNX_New_Nodes.png" width="400" /></a></p>
-<p>To revert your node, ensure you are on the <strong>Remove</strong> tab (it will be bold), choose the node you wish to revert, then click <strong>Continue</strong>.</p>
-<p><a class="glightbox" data-type="image" href="../img/11_NNX_Revert.png"><img alt="Step 2 NNX Remove" src="../img/11_NNX_Revert.png" width="400" /></a></p>
-<p>Next, you need to confirm that this is indeed what you want to do.</p>
-<p><a class="glightbox" data-type="image" href="../img/12_NNX_Revert_Confirm.png"><img alt="Step 3 NNX Remove Confirm" src="../img/12_NNX_Revert_Confirm.png" width="400" /></a></p>
-<p>You should see a <strong>Success</strong> message when your node has been reverted, and all your NNX nodes have been removed.</p>
-<p><a class="glightbox" data-type="image" href="../img/13_NNX_Revert_Success.png"><img alt="Step 3 NNX Remove Success" src="../img/13_NNX_Revert_Success.png" width="400" /></a></p>
-<p>You will be returned to your Nodes page, and your base node number will now appear in your Nodes List.</p>
-<p><a class="glightbox" data-type="image" href="../img/14_NNX_Revert_Nodes.png"><img alt="Step 4 NNX Remove Nodes" src="../img/14_NNX_Revert_Nodes.png" width="400" /></a></p>
+<p>From the <strong>Node Settings</strong> page, click <strong>Manage node numbers</strong> to open the <strong>Node Numbers</strong> page.</p>
+<p>Find the node number you wish to revert, then click <strong>Collapse back to 63001…</strong> (with your own node number).</p>
+<p><a class="glightbox" data-type="image" href="../img/11_NNX_Revert.png"><img alt="Step 1 Collapse Extensions" src="../img/11_NNX_Revert.png" width="400" /></a></p>
+<p>Next, you need to confirm that this is indeed what you want to do. The page lists the extensions that will be deleted. Click <strong>Collapse to 63001</strong> to proceed.</p>
+<p><a class="glightbox" data-type="image" href="../img/12_NNX_Revert_Confirm.png"><img alt="Step 2 Confirm Collapse" src="../img/12_NNX_Revert_Confirm.png" width="400" /></a></p>
+<p>You should see an <strong>Extensions Collapsed</strong> message when your node has been reverted, and all your NNX nodes have been removed.</p>
+<p><a class="glightbox" data-type="image" href="../img/13_NNX_Revert_Success.png"><img alt="Step 3 Extensions Collapsed" src="../img/13_NNX_Revert_Success.png" width="400" /></a></p>
+<p>Click <strong>Node Settings</strong> to return to your Nodes page, and your base node number will now appear in your Nodes List.</p>
+<p><a class="glightbox" data-type="image" href="../img/14_NNX_Revert_Nodes.png"><img alt="Step 4 Reverted Node List" src="../img/14_NNX_Revert_Nodes.png" width="400" /></a></p>
 <h3 id="delete-a-base-node-number">Delete a Base Node Number</h3>
-<p>If you wish to delete a node entirely from your account, follow the process below.</p>
+<p>If you wish to delete a node entirely from your account, follow the process below. If the node number has been extended, <a href="#revert-a-nnx-back-to-an-inn">revert it</a> first.</p>
 <div class="admonition warning">
 <p class="admonition-title">This Will Delete Your Node!</p>
 <p>This process will delete your node entirely from the AllStarLink database, and return your node number to the pool for re-assignment.</p>
 </div>
-<p>From the <strong>Node Settings</strong> page, click <strong>Continue</strong> to open the <strong>Extend/Request/Remove</strong> page.</p>
-<p><a class="glightbox" data-type="image" href="../img/14_NNX_Revert_Nodes.png"><img alt="Step 1 Remove Node" src="../img/14_NNX_Revert_Nodes.png" width="400" /></a></p>
-<p>To delete your node, ensure you are on the <strong>Remove</strong> tab (it will be bold), choose the node you wish to delete, then click <strong>Continue</strong>.</p>
-<p><a class="glightbox" data-type="image" href="../img/15_NNX_Delete_Primary.png"><img alt="Step 2 Remove Node Continue" src="../img/15_NNX_Delete_Primary.png" width="400" /></a></p>
-<p>Next, you will need to confirm that this is indeed what you want to do.</p>
-<p><a class="glightbox" data-type="image" href="../img/17_Delete_Primary.png"><img alt="Step 3 Confirm Delete" src="../img/17_Delete_Primary.png" width="400" /></a></p>
+<p>From the <strong>Node Settings</strong> page, click <strong>Manage node numbers</strong> to open the <strong>Node Numbers</strong> page.</p>
+<p><a class="glightbox" data-type="image" href="../img/2_NNX_Continue.png"><img alt="Step 1 Manage Node Numbers" src="../img/2_NNX_Continue.png" width="400" /></a></p>
+<p>Find the node number you wish to delete, then click <strong>Give up 63001…</strong> (with your own node number).</p>
+<p><a class="glightbox" data-type="image" href="../img/15_NNX_Delete_Primary.png"><img alt="Step 2 Give Up Node" src="../img/15_NNX_Delete_Primary.png" width="400" /></a></p>
+<p>Next, you will need to confirm that this is indeed what you want to do. Click <strong>Give up 63001</strong> to proceed.</p>
+<p><a class="glightbox" data-type="image" href="../img/17_Delete_Primary.png"><img alt="Step 3 Confirm Give Up" src="../img/17_Delete_Primary.png" width="400" /></a></p>
 <p>At this point, you need to ensure that you wipe the configuration from any server that had this node number configured, as it will continue trying to register with AllStarLink, providing unnecessary strain on our resources.</p>
 
 
