@@ -53,13 +53,15 @@
     
     
       
-        
-        
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback">
-        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
-      
     
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/400.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/500.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/600.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/700.css">
     
       <link rel="stylesheet" href="../../stylesheets/extra.css">
     
@@ -103,7 +105,7 @@
   <nav class="md-header__inner md-grid" aria-label="Header">
     <a href="../.." title="AllStarLink Manual" class="md-header__button md-logo" aria-label="AllStarLink Manual" data-md-component="logo">
       
-  <img src="../../assets/allstar-logo-small.png" alt="AllStarLink Manual">
+  <img src="../../assets/allstar-logo.png" alt="AllStarLink Manual">
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
@@ -406,7 +408,7 @@
   <label class="md-nav__title" for="__drawer">
     <a href="../.." title="AllStarLink Manual" class="md-nav__button md-logo" aria-label="AllStarLink Manual" data-md-component="logo">
       
-  <img src="../../assets/allstar-logo-small.png" alt="AllStarLink Manual">
+  <img src="../../assets/allstar-logo.png" alt="AllStarLink Manual">
 
     </a>
     AllStarLink Manual
@@ -3171,14 +3173,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../howto/wt-appauth/" class="md-nav__link">
+      <a href="../../howto/wt-appauth.md" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-  Wt appauth
+  none
 
     
   </span>
@@ -6707,7 +6709,7 @@
 <h2 id="96mhz-oscillator">9.6MHz Oscillator</h2>
 <p>If you want reliable simulcast with an acceptable level of overlap warble, you MUST inject a GPS-disciplined or OCXO 9.6MHz signal to the clock of the VOTER/RTCM, in lieu of their stock internal crystal. </p>
 <p>Otherwise, the inherent internal clock jitter of the VOTER/RTCM will cause CTCSS warble, etc. in areas where your transmitters overlap. The 1 PPS feed that you normally feed the VOTER/RTCM is acceptable for voting, but naturally, a typical crystal-driven clock will slightly drift in between the pulses every second due to inherent jitter, etc., and that isn't good for situations like simulcast which demand sample-accurate performance.</p>
-<p>Here are some comments from Joe, KC2IRV, on the subject. He has also created his own wiki, specific to simulcast issues, you can find it at: <a href="http://rtcmsimulcast.wikifoundry.com/">http://rtcmsimulcast.wikifoundry.com/</a>. </p>
+<p>Here are some comments from Joe, KC2IRV, on the subject. He has also created his own wiki, specific to simulcast issues, you can find it at: <a href="https://allstarsimulcast.com/">https://allstarsimulcast.com/</a>. </p>
 <blockquote>
 <p>I felt I needed to let those on this mailing list know my findings with simulcasting with the RTCM units since I have received a great deal of help and information from people on this list.</p>
 <p>For the past week I have had a two (2) site simulcast system up and running on UHF using the RTCM units. I have done a great deal of testing and proving on the bench and it is so far working beautifully. </p>

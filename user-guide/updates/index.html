@@ -53,13 +53,15 @@
     
     
       
-        
-        
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback">
-        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
-      
     
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/400.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/500.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/600.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/700.css">
     
       <link rel="stylesheet" href="../../stylesheets/extra.css">
     
@@ -103,7 +105,7 @@
   <nav class="md-header__inner md-grid" aria-label="Header">
     <a href="../.." title="AllStarLink Manual" class="md-header__button md-logo" aria-label="AllStarLink Manual" data-md-component="logo">
       
-  <img src="../../assets/allstar-logo-small.png" alt="AllStarLink Manual">
+  <img src="../../assets/allstar-logo.png" alt="AllStarLink Manual">
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
@@ -404,7 +406,7 @@
   <label class="md-nav__title" for="__drawer">
     <a href="../.." title="AllStarLink Manual" class="md-nav__button md-logo" aria-label="AllStarLink Manual" data-md-component="logo">
       
-  <img src="../../assets/allstar-logo-small.png" alt="AllStarLink Manual">
+  <img src="../../assets/allstar-logo.png" alt="AllStarLink Manual">
 
     </a>
     AllStarLink Manual
@@ -3252,14 +3254,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../howto/wt-appauth/" class="md-nav__link">
+      <a href="../../howto/wt-appauth.md" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-  Wt appauth
+  none
 
     
   </span>
@@ -6674,8 +6676,12 @@
 
 <h1 id="updating-asl3">Updating ASL3</h1>
 <p>All of the software components that make up ASL3 are provided by software packages (Debian <code>.deb</code> files) from an centralized Apt repository. This makes upgrades quick and painless for users.</p>
+<div class="admonition note">
+<p class="admonition-title">ASL3 Appliance</p>
+<p>On the ASL3 Appliance, the easiest way to install updates is the <strong>Software Updates</strong> page of the web console. See <a href="../../pi/cockpit-updates/">Software Updates</a>. This page covers updating from the command line, which works on every install, the appliance included.</p>
+</div>
 <h2 id="standard-debian-upgrades">Standard Debian Upgrades</h2>
-<p>Whether ASL3 is installed on a standard Debian installation or you are using the Pi Appliance image, updates follow the standard Debian format:</p>
+<p>Updates from the command line follow the standard Debian format, on a standard Debian installation and on the Pi Appliance image alike:</p>
 <div class="highlight"><pre><span></span><code>sudo apt update
 sudo apt upgrade -y
 </code></pre></div>
