@@ -178,9 +178,6 @@
         <loc>https://allstarlink.github.io/adv-topics/tts/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/adv-topics/uefi-secureboot/</loc>
-      </url>
-      <url>
         <loc>https://allstarlink.github.io/adv-topics/usbinterfaces/</loc>
       </url>
       <url>
@@ -295,19 +292,43 @@
         <loc>https://allstarlink.github.io/install/pi-appliance/pi-detailed/</loc>
       </url>
       <url>
+        <loc>https://allstarlink.github.io/install/ports-services/</loc>
+      </url>
+      <url>
         <loc>https://allstarlink.github.io/install/whats-new/</loc>
       </url>
       <url>
         <loc>https://allstarlink.github.io/mans/</loc>
       </url>
       <url>
+        <loc>https://allstarlink.github.io/mans/allmon3-cmd-client/</loc>
+      </url>
+      <url>
         <loc>https://allstarlink.github.io/mans/allmon3-passwd/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/mans/allmon3-status-client/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/mans/allmon3-voter-client/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/mans/allmon3/</loc>
       </url>
       <url>
         <loc>https://allstarlink.github.io/mans/asl-backup-menu/</loc>
       </url>
       <url>
+        <loc>https://allstarlink.github.io/mans/asl-check-install/</loc>
+      </url>
+      <url>
         <loc>https://allstarlink.github.io/mans/asl-find-sound/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/mans/asl-menu/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/mans/asl-node-auth-check/</loc>
       </url>
       <url>
         <loc>https://allstarlink.github.io/mans/asl-node-lookup/</loc>
@@ -316,10 +337,43 @@
         <loc>https://allstarlink.github.io/mans/asl-play-arn/</loc>
       </url>
       <url>
+        <loc>https://allstarlink.github.io/mans/asl-repo-switch/</loc>
+      </url>
+      <url>
         <loc>https://allstarlink.github.io/mans/asl-say/</loc>
       </url>
       <url>
-        <loc>https://allstarlink.github.io/mans/asl-setup-dkms-mok/</loc>
+        <loc>https://allstarlink.github.io/mans/asl-show-version/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/mans/asl-telemetry/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/mans/asl-tts-nodenames/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/mans/asl-tts-soundpack/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/mans/asl-tts-voice/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/mans/asl-tts/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/mans/asl-web-ui/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/mans/asl3-update-astdb/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/mans/asl3-update-nodelist/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/mans/node-setup/</loc>
+      </url>
+      <url>
+        <loc>https://allstarlink.github.io/mans/radio-tune-menu/</loc>
       </url>
       <url>
         <loc>https://allstarlink.github.io/mans/sa818-menu/</loc>
